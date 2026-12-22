@@ -8,9 +8,9 @@ const leitor = createInterface({
     output: process.stdout
 })
 
-leitor.question('Digite o primeiro número:\n> ', (numero1) => {    
+leitor.question('Digite o 1º número:\n> ', (numero1) => {    
     leitor.question('--------------------\nDigite a operação:\n+: Soma\n-: Subtração\n*: Multiplicação\n/: Divisão\n**: Exponenciação\n//: Raiz\n> ', (operacao) => {        
-        leitor.question('--------------------\nDigite o segundo número:\n> ', (numero2) => {
+        leitor.question('--------------------\nDigite o 2º número:\n> ', (numero2) => {
 
             const num1 = Number(numero1);
             const num2 = Number(numero2);
